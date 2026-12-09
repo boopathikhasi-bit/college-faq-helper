@@ -1,0 +1,12 @@
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+**/.pytest_cache/
+.env
+**/.env
+study_plan.txt
+**/study_plan.txt
+.github/modernize/
