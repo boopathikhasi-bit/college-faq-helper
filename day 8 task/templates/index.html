@@ -8,11 +8,14 @@
 </head>
 <body>
 <main>
-  <h1>College FAQ Helper</h1>
+  <h1>College FAQ Helper😁</h1>
   <form method="post">
     <label for="question">Your question</label>
     <input id="question" name="question" value="{{ question }}" autofocus>
-    <button type="submit">Ask</button>
+    <button type="submit">
+      <img src="{{ url_for('static', filename='dog.svg') }}" alt="" class="button-icon">
+      <span>Ask</span>
+    </button>
   </form>
   {% if question %}
   <section class="reply">
